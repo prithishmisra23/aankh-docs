@@ -104,3 +104,30 @@ One small step a day, 5 commits a day.
   - Done when: a build runs on Linux and release notes cover all three installers.
 
 Total: 42 days.
+
+## Definition of done, per phase
+
+### Phase 1 — Docs
+- Every doc listed in the README exists and is linked from it.
+- The privacy policy, the Play Store checklist and the product spec agree on permissions and on "no data collected".
+- The roadmap has a day number and a Done when line for every step, and a progress log.
+
+### Phase 2 — Android MVP
+- A debug build installs on a device and runs the core loop: camera preview, distance estimate, warning.
+- The limit is adjustable from 25 cm to 60 cm, default 35 cm, and the 2-second dwell rule holds.
+- No camera frame leaves memory: no file write, no network call.
+- The 20-20-20 reminder fires every 20 minutes when it is switched on.
+- The daily summary shows minutes watched and the number of warnings.
+- Unit tests pass for the distance and dwell logic.
+- One low-end and one mid-range device tested; battery drain under 10% per hour written down.
+
+### Phase 3 — Play Store
+- The listing is live in production with icon, feature graphic, 2–4 screenshots and description.
+- The data safety form says no data collected, matching the privacy policy.
+- A signed AAB goes to the internal testing track first, then to production.
+
+### Phase 4 — Laptop app
+- One codebase builds for Windows, macOS and Linux.
+- Same core loop as Android: webcam, distance estimate, warning overlay.
+- Tray icon with pause, resume and settings.
+- No frame is saved or sent.
