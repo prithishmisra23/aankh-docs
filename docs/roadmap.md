@@ -7,6 +7,14 @@ One small step a day, 5 commits a day.
 - A step is finished only when its **Done when** line is true.
 - Every finished step is pushed as up to 5 small commits.
 
+## Working rules
+
+1. One step a day. If a step finishes early, do not start the next one.
+2. A step is up to 5 small commits, one idea per commit. Prefixes: `docs:`, `feat:`, `test:`, `fix:`, `chore:`.
+3. A step is done when its Done when line is true: tick the box, then add a line to `docs/progress.md`.
+4. A missed day is not a catch-up day. The day number moves on and the step stays where it is.
+5. The next step is always the first unticked box, top to bottom.
+
 ## Phase 1 — Docs (2 days · Day 1–2)
 
 - [x] **Day 1** — README, product spec, roadmap, privacy policy, Play Store checklist
