@@ -6,6 +6,7 @@ One small step a day, 5 commits a day.
 - Each line below is one day's step. A day gets at most one step.
 - A step is finished only when its **Done when** line is true.
 - Every finished step is pushed as up to 5 small commits.
+- Next step: **Day 3** — Project setup: Kotlin, Jetpack Compose, CameraX, ML Kit.
 
 ## Working rules
 
@@ -19,7 +20,7 @@ One small step a day, 5 commits a day.
 
 - [x] **Day 1** — README, product spec, roadmap, privacy policy, Play Store checklist
   - Done when: all five docs are in aankh-docs and linked from the README.
-- [ ] **Day 2** — Roadmap fine-tune
+- [x] **Day 2** — Roadmap fine-tune
   - Done when: every step has a day number and a Done when line, and a progress log exists.
 
 ## Phase 2 — Android MVP (20 days · Day 3–22)

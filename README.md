@@ -20,3 +20,4 @@
 - [Roadmap](docs/roadmap.md)
 - [Privacy policy](docs/privacy-policy.md)
 - [Play Store checklist](docs/play-store-checklist.md)
+- [Progress log](docs/progress.md)
