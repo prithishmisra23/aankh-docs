@@ -6,7 +6,7 @@ One small step a day, 5 commits a day.
 - Each line below is one day's step. A day gets at most one step.
 - A step is finished only when its **Done when** line is true.
 - Every finished step is pushed as up to 5 small commits.
-- Next step: **Day 3** — Project setup: Kotlin, Jetpack Compose, CameraX, ML Kit.
+- Next step: **Day 4** — App shell: Compose theme, one screen, navigation stub.
 
 ## Working rules
 
@@ -25,7 +25,7 @@ One small step a day, 5 commits a day.
 
 ## Phase 2 — Android MVP (20 days · Day 3–22)
 
-- [ ] **Day 3** — Project setup: Kotlin, Jetpack Compose, CameraX, ML Kit
+- [x] **Day 3** — Project setup: Kotlin, Jetpack Compose, CameraX, ML Kit
   - Done when: `./gradlew assembleDebug` builds and the app opens on a device.
 - [ ] **Day 4** — App shell: Compose theme, one screen, navigation stub
   - Done when: the app opens on a Home screen with the Aankh name and theme colours.
