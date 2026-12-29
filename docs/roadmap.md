@@ -6,7 +6,7 @@ One small step a day, 5 commits a day.
 - Each line below is one day's step. A day gets at most one step.
 - A step is finished only when its **Done when** line is true.
 - Every finished step is pushed as up to 5 small commits.
-- Next step: **Day 4** — App shell: Compose theme, one screen, navigation stub.
+- Next step: **Day 5** — Camera permission flow and rationale screen.
 
 ## Working rules
 
@@ -27,7 +27,7 @@ One small step a day, 5 commits a day.
 
 - [x] **Day 3** — Project setup: Kotlin, Jetpack Compose, CameraX, ML Kit
   - Done when: `./gradlew assembleDebug` builds and the app opens on a device.
-- [ ] **Day 4** — App shell: Compose theme, one screen, navigation stub
+- [x] **Day 4** — App shell: Compose theme, one screen, navigation stub
   - Done when: the app opens on a Home screen with the Aankh name and theme colours.
 - [ ] **Day 5** — Camera permission flow and rationale screen
   - Done when: a fresh install asks for CAMERA once and shows a clear message when denied.
