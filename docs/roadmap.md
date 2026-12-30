@@ -6,7 +6,7 @@ One small step a day, 5 commits a day.
 - Each line below is one day's step. A day gets at most one step.
 - A step is finished only when its **Done when** line is true.
 - Every finished step is pushed as up to 5 small commits.
-- Next step: **Day 5** — Camera permission flow and rationale screen.
+- Next step: **Day 6** — CameraX preview bound to the lifecycle.
 
 ## Working rules
 
@@ -29,7 +29,7 @@ One small step a day, 5 commits a day.
   - Done when: `./gradlew assembleDebug` builds and the app opens on a device.
 - [x] **Day 4** — App shell: Compose theme, one screen, navigation stub
   - Done when: the app opens on a Home screen with the Aankh name and theme colours.
-- [ ] **Day 5** — Camera permission flow and rationale screen
+- [x] **Day 5** — Camera permission flow and rationale screen
   - Done when: a fresh install asks for CAMERA once and shows a clear message when denied.
 - [ ] **Day 6** — CameraX preview bound to the lifecycle
   - Done when: the front camera preview fills the screen and stops on pause.
