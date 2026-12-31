@@ -6,7 +6,7 @@ One small step a day, 5 commits a day.
 - Each line below is one day's step. A day gets at most one step.
 - A step is finished only when its **Done when** line is true.
 - Every finished step is pushed as up to 5 small commits.
-- Next step: **Day 6** — CameraX preview bound to the lifecycle.
+- Next step: **Day 7** — Face detection with ML Kit on CameraX ImageAnalysis.
 
 ## Working rules
 
@@ -31,7 +31,7 @@ One small step a day, 5 commits a day.
   - Done when: the app opens on a Home screen with the Aankh name and theme colours.
 - [x] **Day 5** — Camera permission flow and rationale screen
   - Done when: a fresh install asks for CAMERA once and shows a clear message when denied.
-- [ ] **Day 6** — CameraX preview bound to the lifecycle
+- [x] **Day 6** — CameraX preview bound to the lifecycle
   - Done when: the front camera preview fills the screen and stops on pause.
 - [ ] **Day 7** — Face detection with ML Kit on CameraX ImageAnalysis
   - Done when: a face box is drawn over the preview and disappears when the face leaves.
