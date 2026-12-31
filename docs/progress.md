@@ -9,5 +9,6 @@ One row per finished day. Day 1 = 26 December 2026.
 | 3 | 28 Dec 2026 | Phase 2 — Project setup: Kotlin, Jetpack Compose, CameraX, ML Kit | 4 in aankh-android |
 | 4 | 29 Dec 2026 | Phase 2 — App shell: Compose theme, Home screen, navigation stub | 5 in aankh-android |
 | 5 | 30 Dec 2026 | Phase 2 — Camera permission flow: CAMERA in manifest, rationale and denied screen, permission gate, unit tests | 8 in aankh-android, 2 in aankh-docs |
+| 6 | 31 Dec 2026 | Phase 2 — CameraX front preview bound to the lifecycle: CameraPreview composable, full-screen Home preview, camera error message with retry | 8 in aankh-android, 2 in aankh-docs |
 
-**Next up:** Day 6 — CameraX preview bound to the lifecycle.
+**Next up:** Day 7 — Face detection with ML Kit on CameraX ImageAnalysis.
