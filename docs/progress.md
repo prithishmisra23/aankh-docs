@@ -10,5 +10,6 @@ One row per finished day. Day 1 = 26 December 2026.
 | 4 | 29 Dec 2026 | Phase 2 — App shell: Compose theme, Home screen, navigation stub | 5 in aankh-android |
 | 5 | 30 Dec 2026 | Phase 2 — Camera permission flow: CAMERA in manifest, rationale and denied screen, permission gate, unit tests | 8 in aankh-android, 2 in aankh-docs |
 | 6 | 31 Dec 2026 | Phase 2 — CameraX front preview bound to the lifecycle: CameraPreview composable, full-screen Home preview, camera error message with retry | 8 in aankh-android, 2 in aankh-docs |
+| 7 | 1 Jan 2027 | Phase 2 — Face detection with ML Kit on CameraX ImageAnalysis: FaceBox and FILL_CENTER mapping with unit tests, FaceAnalyzer, face box overlay on Home, preview and analysis pinned to 4:3 | 8 in aankh-android, 2 in aankh-docs |
 
-**Next up:** Day 7 — Face detection with ML Kit on CameraX ImageAnalysis.
+**Next up:** Day 8 — Face width to distance estimate (pure Kotlin + unit tests).
