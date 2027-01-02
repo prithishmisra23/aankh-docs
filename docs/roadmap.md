@@ -6,7 +6,7 @@ One small step a day, 5 commits a day.
 - Each line below is one day's step. A day gets at most one step.
 - A step is finished only when its **Done when** line is true.
 - Every finished step is pushed as up to 5 small commits.
-- Next step: **Day 8** — Face width to distance estimate (pure Kotlin + unit tests).
+- Next step: **Day 9** — 5-second calibration screen.
 
 ## Working rules
 
@@ -35,7 +35,7 @@ One small step a day, 5 commits a day.
   - Done when: the front camera preview fills the screen and stops on pause.
 - [x] **Day 7** — Face detection with ML Kit on CameraX ImageAnalysis
   - Done when: a face box is drawn over the preview and disappears when the face leaves.
-- [ ] **Day 8** — Face width to distance estimate (pure Kotlin + unit tests)
+- [x] **Day 8** — Face width to distance estimate (pure Kotlin + unit tests)
   - Done when: `distanceCm(faceWidthPx, calibration)` is unit tested and has no Android imports.
 - [ ] **Day 9** — 5-second calibration screen
   - Done when: first run asks the user to hold the phone at arm's length and stores the calibration value.
